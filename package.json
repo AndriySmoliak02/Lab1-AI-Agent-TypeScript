@@ -1,0 +1,19 @@
+
+{
+  "name": "lab1-ai-agent-typescript",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "description": "Laboratory Work 1 - AI Agent and CI/CD automation",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
